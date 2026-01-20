@@ -1,5 +1,6 @@
-## Hi there 👋
+## Prisha Bah
 
+I'm a second-year student at the University of Virginia studying Data Science and Chemistry. I'm interested in using research and data-driven insights to inform and solve public issues in technology, health, and the environment.
 <!--
 **Prishab50/Prishab50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
