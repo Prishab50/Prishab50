@@ -1,4 +1,4 @@
-## Prisha Bah
+## Prisha Bahl
 
 I'm a second-year student at the University of Virginia studying Data Science and Chemistry. I'm interested in using research and data-driven insights to inform and solve public issues in technology, health, and the environment.
 <!--
